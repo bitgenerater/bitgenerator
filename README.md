@@ -16,6 +16,11 @@ University of Peradeniya
 **Database:** MongoDB, MySQL , MariaDB
 **Other Tools:** Git, VS Code, Visual Studio,IntelliJ, Docker, Postman, WordPress, Linux  
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+
 ---
 
 ## 💼 Experience  
@@ -36,8 +41,8 @@ University of Peradeniya
 ---
 
 ## 📈 GitHub Stats  
-![Menaka's GitHub stats](https://github-readme-stats.vercel.app/api?username=menakajayasundara&show_icons=true&theme=react)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=menakajayasundara&layout=compact)  
+![Menaka's GitHub stats](https://github-readme-stats.vercel.app/api?username=bitgenerator&show_icons=true&theme=react)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bitgenerator&layout=compact)  
 
 ---
 
